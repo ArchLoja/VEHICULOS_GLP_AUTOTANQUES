@@ -2,7 +2,7 @@
 {
   "id": "./",
   "name": "Control Anual GLP y autotanques",
-  "short_name": "Control Anual GLP y autotanques",
+  "short_name": "Control Anual GLP",
   "description": "Sistema de consulta del Control Anual de vehículos de GLP y autotanques.",
   "lang": "es-EC",
   "start_url": "./",
@@ -33,6 +33,21 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Menú principal en computadora"
+    },
+    {
+      "src": "./screenshot-mobile.png",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "label": "Menú principal en celular"
     }
   ]
 }
